@@ -402,3 +402,63 @@
 .ps-cards--single .ps-card-cta {
   align-self: stretch;
 }
+
+/* Change request (post-launch twist) inside a problem statement card */
+.ps-card-change {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-self: stretch;
+  margin-top: 4px;
+  padding-top: 12px;
+  border-top: 1px dashed rgba(184, 73, 90, 0.5);
+}
+
+.ps-card-change-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: #e7a3ad;
+}
+
+.ps-card-change-dot {
+  flex-shrink: 0;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #d0566a;
+  box-shadow: 0 0 0 3px rgba(143, 38, 53, 0.35);
+  animation: tl-dot-blink 2.4s ease-in-out infinite;
+}
+
+.ps-card-download--change {
+  border-color: #b8495a;
+  color: #e7a3ad;
+  white-space: normal;
+  text-align: center;
+}
+
+.ps-card-download--change:hover,
+.ps-card-download--change:focus-visible {
+  background-color: #8f2635;
+  border-color: #d0566a;
+  color: #ffffff;
+}
+
+@keyframes tl-dot-blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.35; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ps-card-change-dot {
+    animation: none;
+  }
+}
